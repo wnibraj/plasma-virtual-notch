@@ -12,7 +12,7 @@ Window {
     readonly property string out: args.length >= 1 ? args[args.length - 1] : "preview.png"
 
     width: 720
-    height: scene === "card" ? 340 : 72
+    height: scene === "card" ? 460 : 72
     visible: true
     color: "#0b0b12"
 
@@ -49,9 +49,28 @@ Window {
     // ---- mock of the PlasmoidItem state the visuals read
     QtObject {
         id: mock
-        readonly property color cBg: "#000000"
-        readonly property color cText: "#e0d4ff"
-        readonly property color cDim: "#6c6c80"
+        readonly property color cSurface: "#17191f"
+        readonly property color cRaised: "#272a32"
+        readonly property color cMuted: "#999da9"
+        readonly property int motionFast: 110
+        readonly property int motionPanel: 190
+        readonly property int motionMorph: 285
+        readonly property bool compactLayout: false
+        readonly property bool reducedMotion: false
+        readonly property bool enableWeather: true
+        readonly property bool enableSystemMonitor: true
+        readonly property bool enableBattery: true
+        readonly property bool gpuSleeping: false
+        readonly property string cpuThermalState: ""
+        readonly property int cardCornerRadius: 26
+        readonly property int notchCornerRadius: 14
+        readonly property bool slideAwayEnabled: true
+        readonly property bool rimGlowEnabled: true
+        readonly property real customBackgroundOpacity: 1.0
+        readonly property var eventQueue: null
+        readonly property color cBg: "#0b0c10"
+        readonly property color cText: "#f5f5f7"
+        readonly property color cDim: "#b9bbc4"
         readonly property color cAccent: "#c77dff"
         readonly property color cPink: "#ff8fd8"
         readonly property color cCyan: "#5cf2ff"
@@ -60,9 +79,9 @@ Window {
         readonly property color cWarn: "#ffd75c"
         readonly property color cHot: "#ff5c8a"
         readonly property string monoFont: "GeistMono Nerd Font"
-        readonly property int notchW: 250
+        readonly property int notchW: 136
         readonly property int notchH: 32
-        readonly property int cardW: 380
+        readonly property int cardW: 420
         readonly property int fillet: 10
 
         readonly property var micApps: win.scene === "mic" ? ["Discord"] : []

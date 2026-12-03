@@ -1,14 +1,17 @@
 {
     "KPackageStructure": "KWin/Script",
     "KPlugin": {
-        "Authors": [ { "Name": "wnibraj" } ],
-        "Description": "Hover helper for the Virtual Notch widget: tells it where the cursor is (the notch itself is click-through).",
+        "Authors": [
+            { "Name": "wnibraj" },
+            { "Name": "GaneshNil", "Email": "" }
+        ],
+        "Description": "Hover helper for the Virtual Notch Dynamic Island: coordinates cursor position and expanded card interaction zones.",
         "EnabledByDefault": false,
         "Id": "virtualnotch",
         "License": "GPL-2.0+",
         "Name": "Virtual Notch hover",
-        "Version": "1.0.0",
-        "Website": "https://github.com/wnibraj/plasma-virtual-notch"
+        "Version": "2.0.0",
+        "Website": "https://github.com/GaneshNil/plasma-virtual-notch"
     },
     "X-Plasma-API": "javascript"
 }

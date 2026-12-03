@@ -4,11 +4,111 @@
       xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
   <kcfgfile name=""/>
   <group name="General">
-    <!-- No multi-line comments in this file: Plasma's parser drops the entries after them. -->
-    <!-- Set by the virtualnotch KWin script: 0 away, 1 near the notch, 2 over the card, 3 top edge -->
+    <!-- Hover state from KWin script: 0=away, 1=near, 2=over card, 3=top edge -->
     <entry name="hover" type="Int">
       <default>0</default>
     </entry>
+    <!-- Notch Geometry -->
+    <entry name="notchWidth" type="Int">
+      <default>136</default>
+    </entry>
+    <entry name="notchHeight" type="Int">
+      <default>32</default>
+    </entry>
+    <entry name="cardWidth" type="Int">
+      <default>420</default>
+    </entry>
+    <entry name="filletRadius" type="Int">
+      <default>10</default>
+    </entry>
+    <entry name="notchCornerRadius" type="Int">
+      <default>14</default>
+    </entry>
+    <entry name="cardCornerRadius" type="Int">
+      <default>26</default>
+    </entry>
+
+    <entry name="activeTab" type="Int"><default>-1</default></entry>
+    <entry name="toggleCommand" type="String"><default></default></entry>
+    <entry name="wallpaperFavorites" type="StringList"><default></default></entry>
+    <entry name="recentWallpapers" type="StringList"><default></default></entry>
+    <entry name="reducedMotion" type="Bool"><default>false</default></entry>
+    <entry name="systemAccent" type="Bool"><default>false</default></entry>
+    <entry name="artworkAccentEnabled" type="Bool"><default>true</default></entry>
+    <entry name="compactLayout" type="Bool"><default>false</default></entry>
+    <!-- Appearance & Theme -->
+    <entry name="backgroundColor" type="Color">
+      <default>#0b0c10</default>
+    </entry>
+    <entry name="accentColor" type="Color">
+      <default>#c084fc</default>
+    </entry>
+    <entry name="musicAccentColor" type="Color">
+      <default>#edafc6</default>
+    </entry>
+    <entry name="micAccentColor" type="Color">
+      <default>#ff9f43</default>
+    </entry>
+    <entry name="rimGlowEnabled" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="customBackgroundOpacity" type="Double">
+      <default>1.0</default>
+    </entry>
+
+    <!-- Timing & Behavior -->
+    <entry name="dwellTimeMs" type="Int">
+      <default>600</default>
+    </entry>
+    <entry name="activityDurationMs" type="Int">
+      <default>3500</default>
+    </entry>
+    <entry name="slideAwayEnabled" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="wallpaperTransition" type="String">
+      <default>circle</default>
+    </entry>
+    <entry name="bridgeToken" type="String">
+      <default></default>
+    </entry>
+
+    <!-- Feature Module Toggles -->
+    <entry name="enableMedia" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableMicrophone" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableNotifications" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableSystemMonitor" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableAudio" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableNetwork" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableBluetooth" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableBattery" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableUsb" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="enableClipboard" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="enableWeather" type="Bool">
+      <default>true</default>
+    </entry>
+
+    <!-- Hardware Sensors & Location -->
     <entry name="gpuSensor" type="String">
       <default>gpu/gpu0</default>
     </entry>

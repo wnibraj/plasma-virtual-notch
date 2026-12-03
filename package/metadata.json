@@ -1,15 +1,18 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Authors": [ { "Name": "wnibraj" } ],
+        "Authors": [
+            { "Name": "wnibraj" },
+            { "Name": "GaneshNil", "Email": "" }
+        ],
         "Category": "System Information",
-        "Description": "A virtual MacBook-style notch for Plasma 6 (Wayland): mic-in-use indicator, now playing, and a hover card with temperatures and system stats.",
+        "Description": "Dynamic Island & System Control Center for KDE Plasma 6 (Wayland): hardware sensors, MPRIS media, quick toggles, notifications, and wallpaper island.",
         "Icon": "audio-input-microphone",
         "Id": "io.github.wnibraj.virtualnotch",
         "License": "GPL-2.0+",
-        "Name": "Virtual Notch",
-        "Version": "1.0.0",
-        "Website": "https://github.com/wnibraj/plasma-virtual-notch"
+        "Name": "Virtual Notch Dynamic Island",
+        "Version": "2.0.0",
+        "Website": "https://github.com/GaneshNil/plasma-virtual-notch"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
 }
